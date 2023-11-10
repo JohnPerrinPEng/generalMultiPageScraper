@@ -96,4 +96,5 @@ for i in range(1,60):
         # big_df.to_csv(filename, index=False)
 
 print(len(big_df))
+
 big_df.to_csv(filename, index=False)
